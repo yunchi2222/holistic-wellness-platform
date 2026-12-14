@@ -1,6 +1,6 @@
-# Within Wellness Journal
+# In Between Wellness Journal
 
-這是 Within 網站的原始檔。GitHub Pages 從 `main` 分支的根目錄發布。
+這是 In Between 網站的原始檔。GitHub Pages 從 `main` 分支的根目錄發布。
 
 ## 後續編輯
 
