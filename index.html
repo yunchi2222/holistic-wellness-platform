@@ -65,6 +65,17 @@ section[id]{scroll-margin-top:94px}
 .category-grid .reveal:nth-child(3),.story-grid .reveal:nth-child(3){transition-delay:.16s}
 @media(max-width:640px){.header{height:66px}.header.is-scrolled{box-shadow:0 5px 16px rgba(45,39,28,.07)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal-ready .reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Clear story card and generous section break */
+.stories .story{background:#F6E7C6;border:1px solid rgba(82,60,48,.48);border-top:1px solid rgba(82,60,48,.48);padding:34px 36px 30px;min-height:250px;box-shadow:0 12px 32px rgba(82,60,48,.055)}
+.stories .story:hover,.stories .story:focus-within{border-color:#523C30;box-shadow:0 18px 38px rgba(82,60,48,.10);transform:translateY(-4px)}
+.stories .story-tag{margin-bottom:18px}
+.stories .story h3{margin:0 0 12px}
+.stories .story p{margin:0 0 28px}
+.stories .story-meta{margin-top:auto}
+#stories{margin-bottom:clamp(68px,8vw,118px)}
+.about-title>.eyebrow{display:none}
+@media(max-width:640px){.stories .story{padding:25px 22px 23px;min-height:220px}.stories .story-tag{margin-bottom:15px}#stories{margin-bottom:64px}}
 </style>
 </head>
 <body>
@@ -91,7 +102,7 @@ section[id]{scroll-margin-top:94px}
     </section>
     <section class="stories" id="stories"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Notes on wellbeing</div><h2>Latest story</h2></div><a class="text-link" href="directory.html?type=stories">閱讀文章 &nbsp; ↗</a></div><div class="story-grid"><article class="story"><a href="detail.html?type=story&id=movement"><div class="story-tag">身體與動作 · 瑜伽入門</div><h3>瑜伽，不只是把身體擺成一個姿勢</h3><p>從體位法與呼吸開始，練習留意身體當下的感受。</p><div class="story-meta">IN BETWEEN EDITORS</div></a></article></div></div></section>
     <section class="experiences" id="experiences"><div class="wrap experience-row"><div class="experience-art"><svg viewBox="0 0 600 390" preserveAspectRatio="xMidYMid slice"><rect width="600" height="390" fill="#556B2F"/><path d="M0 249c91-48 160-17 241 7 101 30 215-39 359-9v143H0V249Z" fill="#718143"/><path d="M0 292c137-53 226 17 334 5 93-10 170-43 266-17v110H0V292Z" fill="#F6E7C6"/><path d="M0 340c167-32 244 8 361 0 87-6 155-23 239-12v62H0v-50Z" fill="#556B2F"/><circle cx="446" cy="80" r="38" fill="#F6E7C6"/><path d="M35 278c24-70 42-92 67-111m-22 54 31-25m-66 43-25-27m479 68c7-42 24-74 47-100m-27 46 29-18m-49 37-25-22" stroke="#F6E7C6" stroke-width="3" opacity=".66"/><path d="M237 302c12-45 29-76 54-99m-28 49 27-21" stroke="#F6E7C6" stroke-width="2" opacity=".72"/></svg></div><div class="experience-copy"><div class="eyebrow">Come as you are · 一起體驗</div><h2>Make space<br>for a slower day.</h2><p>一段留給自己，也留給感受的時間。跟著引導者走進自然，重新找回身體與環境的連結。</p><div class="event-details"><div><span>DATE</span><strong>2027. 01. 18</strong></div><div><span>PLACE</span><strong>台北 · 陽明山</strong></div><div><span>TIME</span><strong>09:00—12:00</strong></div></div><a class="button" href="detail.html?type=event&id=slow-day">探索活動與報名 <span>↗</span></a></div></div></section>
-    <section class="wrap about" id="about"><div class="about-grid"><div class="about-title"><div class="eyebrow">A note from In Between</div><h2>About<br>In Between</h2><a class="text-link" href="index.html#collaborate">與我們合作 &nbsp; ↗</a></div><div class="about-copy"><p class="lead">我們相信，照顧自己可以有很多種樣子。</p><p>In Between 是一個關於整體身心健康的獨立媒體平台。我們從身體、心理、生活與環境出發，探索健康如何在日常裡被理解、練習與分享。</p></div></div></section>
+    <section class="wrap about" id="about"><div class="about-grid"><div class="about-title"><h2>About<br>In Between</h2><a class="text-link" href="index.html#collaborate">與我們合作 &nbsp; ↗</a></div><div class="about-copy"><p class="lead">我們相信，照顧自己可以有很多種樣子。</p><p>In Between 是一個關於整體身心健康的獨立媒體平台。我們從身體、心理、生活與環境出發，探索健康如何在日常裡被理解、練習與分享。</p></div></div></section>
     <section class="collaborate" id="collaborate"><div class="wrap collab-grid"><div><div class="eyebrow">Good things grow together</div><h2>Let’s make room<br>for new perspectives.</h2><p>如果你是身心健康工作者、品牌與空間、海外內容夥伴，或正在策劃一場體驗，歡迎與我們聊聊。</p><div class="collab-types"><span>Wellness Practitioner</span><span>Brand & Space</span><span>International Contributor</span><span>Event Partner</span></div></div><form class="contact" id="contact-form"><input name="name" placeholder="你的名字 / Name" required><input name="email" type="email" placeholder="電子郵件 / Email" required><textarea name="message" placeholder="想和我們聊聊什麼？ / Your message" required></textarea><button class="button" type="submit">傳送合作邀請 <span>↗</span></button><div class="form-note" aria-live="polite"></div></form></div></section>
   </main>
   <footer><div class="wrap footer-inner"><a class="footer-brand" href="#home">In Between</a><span>© 2026 IN BETWEEN</span><div class="footer-links"><a href="directory.html?type=categories">探索</a><a href="directory.html?type=people">人物</a><a href="directory.html?type=experiences">活動</a><a href="mailto:hello@within-journal.com">聯絡</a></div><span>MADE WITH CURIOSITY ♡</span></div></footer>
